@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — OHM DOORS &amp; DESIGNERS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'royal-gold': '#D4AF37',
+            'royal-gold-bright': '#E8CB67',
+            'royal-gold-deep': '#7C610B',
+            'matte-black': '#111111',
+            'matte-surface': '#1A1816',
+            'deep-brown': '#3B2418',
+            'deep-brown-dark': '#26160E',
+            'peacock-green': '#087F70',
+            'peacock-green-dark': '#056357',
+            'peacock-tint': '#5ED3C2',
+            'ivory-white': '#F5F0E6',
+            'ivory-card': '#FFFFFF',
+            'ivory-muted': '#EAE2D3',
+            'ink-dark': '#1A1613',
+            'ink-muted': '#544942',
+            'ink-light': '#F5F0E6',
+            'ink-light-muted': '#D5CCB9',
+            'border-ivory': '#D9CEBA',
+            'border-gold': '#4D3F16',
+          },
+          fontFamily: {
+            'display': ['"Crimson Pro"', '"Noto Sans Tamil"', 'serif'],
+            'headline': ['"Crimson Pro"', '"Noto Sans Tamil"', 'serif'],
+            'title': ['"Commissioner"', '"Noto Sans Tamil"', 'sans-serif'],
+            'body': ['"Commissioner"', '"Noto Sans Tamil"', 'sans-serif'],
+            'label': ['"Commissioner"', '"Noto Sans Tamil"', 'sans-serif'],
+            'mono': ['"Spline Sans Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['60px', { lineHeight: '66px', letterSpacing: '-0.02em', fontWeight: '500' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+            'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+            'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+            'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.01em', fontWeight: '500' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.005em', fontWeight: '500' }],
+            'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0em', fontWeight: '500' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.01em', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.04em', fontWeight: '500' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.06em', fontWeight: '500' }],
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-sm': '48px',
+            'section-md': '64px',
+            'section-lg': '96px',
+          },
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-ivory-white text-ink-dark font-body antialiased selection:bg-royal-gold selection:text-matte-black">
+  <main class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+
+    <!-- Left Brand & Emblem Showcase Panel -->
+    <section class="lg:col-span-6 relative bg-matte-black text-ink-light flex flex-col justify-between p-gutter-lg sm:p-gutter-xl lg:p-section-md border-b lg:border-b-0 lg:border-r border-royal-gold/40 overflow-hidden">
+      <!-- Subtle Architectural Door Backdrop -->
+      <div class="absolute inset-0 pointer-events-none">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRRc_AjCsFAu713h7141itss3vp8ih1CByq2Nrr0N7qmL_VAWc3UFsLY66pKZ28S-5Y5vr2LUcFKYaEalcS9UAaxdFSilKj9yYMcEsI4jkHsmoxg5Trxv_iRWBJvhmU22afKtqjwdiSJHMEzemJ-Wpu7ZNtWrfcBXhQfEB5Gmng_X49LQP588F4VdWfkHKJYJRs_mICuoX9987u2n8RBckT29G_vJxtfreJ7tKZywfE71ubGp0ym0C86on1g" alt class="w-full h-full object-cover opacity-20" data-stitch-original-src="8a36fc4f8ca1df4e===../../images/hero_entrance_door.jpg">
+        <div class="absolute inset-0 bg-gradient-to-b from-matte-black/90 via-matte-black/80 to-deep-brown-dark/95"></div>
+      </div>
+
+      <!-- Top Back Navigation -->
+      <div class="relative z-10 flex items-center justify-between gap-gutter-md">
+        <a href="../om-doors-designers/OmDoorsDesignersWebsite.html" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-ink-light-muted hover:text-royal-gold-bright transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-gold">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Website</span>
+        </a>
+        <span class="font-label text-label-sm uppercase tracking-widest text-royal-gold-bright border border-royal-gold/40 rounded px-2.5 py-1" data-design-text-token="label-sm">
+          Client &amp; Dealer Portal
+        </span>
+      </div>
+
+      <!-- Centered Brand Emblem & Identity -->
+      <div class="relative z-10 my-section-sm lg:my-0 flex flex-col items-center text-center gap-gutter-lg max-w-md mx-auto">
+        <div class="w-44 h-44 sm:w-52 sm:h-52 rounded-md border-2 border-royal-gold/70 bg-matte-black overflow-hidden p-1">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1cg6XF6wjoY1_fN4Sbz8ADjyAZTTlkksUoaciSnti0H8lWw1xw4GwG3XrAV9cUNqckkc2GwPNG-O93v8CNVN-l9D6AbDOknliCHS6cIiv-394nIPPpXBhgN8X-1dJxSTCGw6IxA_XZ7dDBbvjLjSzn3Hb2wDNBGrgzLwIJb3fUM1kRxQSnWQ-3Fn2iqflVQ5uoYCRq5FRP0t1eBDdnTi-79p42zVenNoyBAhhiV5eVhjIRkpxlinbZC8T8F0H" alt="OHM DOORS &amp; DESIGNERS Vel and CNC Machine Gold Emblem" class="w-full h-full object-cover rounded" data-stitch-original-src="b364ac8e4a286b24===../../images/om_vel_machine_logo.jpg">
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-widest text-royal-gold" data-design-text-token="label-sm">
+            Traditional Elegance • Modern Designs
+          </span>
+          <h1 class="font-display text-display-md-mobile md:text-display-md text-ivory-white text-balance" data-design-text-token="display-md">
+            OHM DOORS &amp; DESIGNERS
+          </h1>
+          <p class="font-body text-body-md text-ink-light-muted text-pretty" data-design-text-token="body-md">
+            Review custom CNC door carving proofs, track manufacturing milestones, and manage site installation schedules from one portal.
+          </p>
+        </div>
+
+        <div class="w-full grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-royal-gold/30 text-left">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-lg text-royal-gold-bright tabular-nums" data-design-text-token="title-lg">CNC</span>
+            <span class="font-label text-label-sm text-ink-light-muted" data-design-text-token="label-sm">Design Proofs</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-lg text-royal-gold-bright tabular-nums" data-design-text-token="title-lg">Live</span>
+            <span class="font-label text-label-sm text-ink-light-muted" data-design-text-token="label-sm">Order Status</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-lg text-royal-gold-bright tabular-nums" data-design-text-token="title-lg">24/7</span>
+            <span class="font-label text-label-sm text-ink-light-muted" data-design-text-token="label-sm">Quote History</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Studio Location -->
+      <div class="relative z-10 flex items-center justify-between gap-gutter-md text-ink-light-muted font-label text-label-sm border-t border-royal-gold/25 pt-gutter-md">
+        <span data-design-text-token="label-sm">Owner: T. Baranidharan • Chennai</span>
+        <span class="tabular-nums" data-design-text-token="label-sm">+91 96294 24164</span>
+      </div>
+    </section>
+
+    <!-- Right Sign-In Form Panel -->
+    <section class="lg:col-span-6 bg-ivory-white flex items-center justify-center p-gutter-lg sm:p-gutter-xl lg:p-section-md">
+      <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+
+        <!-- Account Type Switcher -->
+        <div class="grid grid-cols-2 bg-ivory-muted border border-border-ivory rounded p-1 gap-1" role="tablist" aria-label="Account type">
+          <button type="button" role="tab" aria-selected="true" data-role-tab="client" class="role-tab bg-matte-black text-royal-gold-bright rounded py-2 px-gutter-md font-label text-label-lg transition-colors duration-150">
+            <span data-design-text-token="label-lg">Client Login</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-role-tab="dealer" class="role-tab text-ink-muted hover:text-ink-dark rounded py-2 px-gutter-md font-label text-label-lg transition-colors duration-150">
+            <span data-design-text-token="label-lg">Dealer &amp; Architect</span>
+          </button>
+        </div>
+
+        <!-- Sign-In Card -->
+        <div class="bg-ivory-card border border-border-ivory rounded-md p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink-dark" data-design-text-token="headline-lg">
+              Sign In to Your Account
+            </h2>
+            <p id="role-subtitle" class="font-body text-body-md text-ink-muted text-pretty" data-design-text-token="body-md">
+              Enter your registered email or mobile number to access your custom door orders.
+            </p>
+          </div>
+
+          <form id="login-form" class="flex flex-col gap-gutter-md" novalidate>
+            <!-- Email or Phone -->
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="login-identifier" class="font-label text-label-lg text-ink-dark" data-design-text-token="label-lg">
+                Email or Mobile Number
+              </label>
+              <div class="relative">
+                <span class="material-symbols-outlined text-[20px] text-ink-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">person</span>
+                <input id="login-identifier" name="identifier" type="text" required autocomplete="username" placeholder="name@example.com or +91 96294 24164" class="w-full rounded border border-border-ivory bg-ivory-white pl-10 pr-3.5 py-2.5 font-body text-body-md text-ink-dark placeholder:text-ink-muted/60 focus:border-deep-brown focus:ring-1 focus:ring-deep-brown">
+              </div>
+            </div>
+
+            <!-- Password -->
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <label for="login-password" class="font-label text-label-lg text-ink-dark" data-design-text-token="label-lg">
+                  Password
+                </label>
+                <a href="#forgot-password" id="forgot-link" class="font-label text-label-sm text-peacock-green hover:text-peacock-green-dark transition-colors duration-150" data-design-text-token="label-sm">
+                  Forgot password?
+                </a>
+              </div>
+              <div class="relative">
+                <span class="material-symbols-outlined text-[20px] text-ink-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">lock</span>
+                <input id="login-password" name="password" type="password" required autocomplete="current-password" placeholder="Enter your password" class="w-full rounded border border-border-ivory bg-ivory-white pl-10 pr-11 py-2.5 font-body text-body-md text-ink-dark placeholder:text-ink-muted/60 focus:border-deep-brown focus:ring-1 focus:ring-deep-brown">
+                <button id="toggle-password" type="button" aria-label="Show password" class="absolute right-3 top-1/2 -translate-y-1/2 text-ink-muted hover:text-ink-dark transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-royal-gold rounded">
+                  <span id="toggle-password-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Remember Me -->
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer select-none">
+              <input type="checkbox" name="remember" class="rounded border-border-ivory text-deep-brown focus:ring-deep-brown">
+              <span class="font-body text-body-md text-ink-muted" data-design-text-token="body-md">Keep me signed in on this device</span>
+            </label>
+
+            <!-- Primary Submit CTA -->
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-royal-gold text-matte-black px-gutter-lg py-3 rounded font-label text-label-lg transition-colors duration-150 hover:bg-royal-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep-brown">
+              <span data-design-text-token="label-lg">Sign In</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+            </button>
+
+            <!-- Divider -->
+            <div class="flex items-center gap-gutter-md py-gutter-xs">
+              <div class="h-px flex-1 bg-border-ivory"></div>
+              <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">Or</span>
+              <div class="h-px flex-1 bg-border-ivory"></div>
+            </div>
+
+            <!-- WhatsApp OTP Sign-In -->
+            <button id="whatsapp-otp-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-peacock-green-dark text-ivory-card px-gutter-lg py-3 rounded font-label text-label-lg transition-colors duration-150 hover:bg-matte-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-peacock-green">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Sign In with WhatsApp OTP</span>
+            </button>
+
+            <!-- Status Feedback -->
+            <div id="login-feedback" hidden role="status" class="rounded border border-peacock-green bg-ivory-white p-gutter-md text-ink-dark font-body text-body-md"></div>
+          </form>
+        </div>
+
+        <!-- Bottom Account Request Link -->
+        <p class="text-center font-body text-body-md text-ink-muted" data-design-text-token="body-md">
+          New to OHM DOORS &amp; DESIGNERS?
+          <a href="../om-doors-designers/OmDoorsDesignersWebsite.html#contact" class="font-semibold text-deep-brown hover:text-royal-gold-deep underline underline-offset-4 transition-colors duration-150">
+            Request Portal Access
+          </a>
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      const roleTabs = document.querySelectorAll('.role-tab');
+      const roleSubtitle = document.getElementById('role-subtitle');
+      const passwordInput = document.getElementById('login-password');
+      const togglePasswordBtn = document.getElementById('toggle-password');
+      const togglePasswordIcon = document.getElementById('toggle-password-icon');
+      const loginForm = document.getElementById('login-form');
+      const whatsappOtpBtn = document.getElementById('whatsapp-otp-btn');
+      const forgotLink = document.getElementById('forgot-link');
+      const feedback = document.getElementById('login-feedback');
+
+      roleTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          roleTabs.forEach((btn) => {
+            btn.setAttribute('aria-selected', 'false');
+            btn.classList.remove('bg-matte-black', 'text-royal-gold-bright');
+            btn.classList.add('text-ink-muted', 'hover:text-ink-dark');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.add('bg-matte-black', 'text-royal-gold-bright');
+          tab.classList.remove('text-ink-muted', 'hover:text-ink-dark');
+
+          const isDealer = tab.getAttribute('data-role-tab') === 'dealer';
+          roleSubtitle.textContent = isDealer
+            ? 'Sign in with your partner ID to access wholesale catalogues, CAD templates, and bulk quotes.'
+            : 'Enter your registered email or mobile number to access your custom door orders.';
+        });
+      });
+
+      togglePasswordBtn.addEventListener('click', () => {
+        const isPassword = passwordInput.type === 'password';
+        passwordInput.type = isPassword ? 'text' : 'password';
+        togglePasswordIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+        togglePasswordBtn.setAttribute('aria-label', isPassword ? 'Hide password' : 'Show password');
+      });
+
+      function showFeedback(message) {
+        feedback.textContent = message;
+        feedback.hidden = false;
+      }
+
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const identifier = document.getElementById('login-identifier').value.trim();
+        const password = passwordInput.value.trim();
+        if (!identifier || !password) {
+          showFeedback('Please enter both your email/mobile number and password.');
+          return;
+        }
+        showFeedback('Welcome back to OHM DOORS & DESIGNERS. Signing you into your portal...');
+      });
+
+      whatsappOtpBtn.addEventListener('click', () => {
+        showFeedback('A 6-digit verification code has been queued for your registered WhatsApp number.');
+      });
+
+      forgotLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        showFeedback('Enter your registered email or mobile number above and our support team will send a reset link.');
+      });
+    })();
+  </script>
+
+
+</body></html>
